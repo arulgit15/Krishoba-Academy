@@ -5,6 +5,12 @@ backend:
   base_url: https://krishoba-academy.pages.dev
   auth_endpoint: /api/auth
 
+app_title: "Krishoba Academy CMS"
+site_url: "https://krishoba-academy.pages.dev"
+logo:
+  src: "/icons/icon-192x192.png"
+  show_in_header: true
+
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
 
@@ -12,6 +18,7 @@ collections:
   - name: "jobs"
     label: "TNPSC & Govt Job Updates"
     label_singular: "Job Notification"
+    icon: "campaign"
     folder: "src/content/jobs"
     extension: "json"
     format: "json"
@@ -56,11 +63,13 @@ collections:
   - name: "courses"
     label: "Courses & Exam Tracks"
     label_singular: "Course"
+    icon: "menu_book"
     folder: "src/content/courses"
     extension: "json"
     format: "json"
     create: true
     slug: "{{slug}}"
+    summary: "{{title}} — {{category}}"
     fields:
       - { label: "URL Slug", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens only"] }
       - { label: "Course Title", name: "title", widget: "string" }
@@ -81,11 +90,13 @@ collections:
   - name: "faculty"
     label: "Faculty & Mentors"
     label_singular: "Faculty Member"
+    icon: "groups"
     folder: "src/content/faculty"
     extension: "json"
     format: "json"
     create: true
     slug: "{{slug}}"
+    summary: "{{order}}. {{name}} — {{role}}"
     fields:
       - { label: "URL Slug", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens only"] }
       - { label: "Full Name", name: "name", widget: "string" }
@@ -105,11 +116,13 @@ collections:
   - name: "achievements"
     label: "Achievements & Success Stories"
     label_singular: "Achievement"
+    icon: "emoji_events"
     folder: "src/content/achievements"
     extension: "json"
     format: "json"
     create: true
     slug: "{{id}}"
+    summary: "{{studentOrMilestoneName}} — {{examName}} ({{year}})"
     fields:
       - { label: "ID", name: "id", widget: "string" }
       - { label: "Title", name: "title", widget: "string" }
@@ -130,11 +143,13 @@ collections:
   - name: "testimonials"
     label: "Video Testimonials"
     label_singular: "Testimonial"
+    icon: "play_circle"
     folder: "src/content/testimonials"
     extension: "json"
     format: "json"
     create: true
     slug: "{{id}}"
+    summary: "{{studentName}} — {{examOrBatch}}"
     fields:
       - { label: "ID", name: "id", widget: "string" }
       - { label: "Student Name", name: "studentName", widget: "string" }
@@ -149,6 +164,7 @@ collections:
 
   - name: "settings"
     label: "Academy Settings"
+    icon: "settings"
     files:
       - label: "Site Identity, Contacts & FAQs"
         name: "site"

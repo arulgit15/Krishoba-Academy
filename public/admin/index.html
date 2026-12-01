@@ -3,13 +3,46 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="robots" content="noindex, nofollow" />
     <title>Krishoba Academy — Content Admin</title>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
   </head>
   <body>
     <!-- Sveltia CMS: Git-backed lightweight admin for Courses, Faculty, Achievements, Testimonials & TNPSC Job Updates -->
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js" type="module"></script>
+    <script type="module">
+      const registerBrandingPreview = () => {
+        if (!window.CMS?.registerPreviewStyle) return;
+        window.CMS.registerPreviewStyle(
+          `
+            body {
+              padding: 20px 24px;
+              line-height: 1.6;
+            }
+            section {
+              padding: 12px 0;
+              border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+            }
+            section:last-child {
+              border-bottom: none;
+            }
+            img {
+              max-width: 100%;
+              border-radius: 10px;
+            }
+          `,
+          { raw: true }
+        );
+      };
+      if (document.readyState === "loading") {
+        window.addEventListener("DOMContentLoaded", registerBrandingPreview, { once: true });
+      } else {
+        registerBrandingPreview();
+      }
+    </script>
   </body>
 </html>
