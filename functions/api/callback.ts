@@ -77,6 +77,7 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
     headers: {
       Accept: "application/json",
       "Content-Type": "application/json",
+      "User-Agent": "Krishoba-Academy-CMS",
     },
     body: JSON.stringify({
       client_id: GITHUB_CLIENT_ID,

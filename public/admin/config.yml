@@ -2,6 +2,7 @@ backend:
   name: github
   repo: arulgit15/Krishoba-Academy
   branch: main
+  base_url: https://krishoba-academy.pages.dev
   auth_endpoint: /api/auth
 
 media_folder: "public/images/uploads"
