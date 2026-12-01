@@ -1,0 +1,12 @@
+{
+  "id": "test-ig-1",
+  "studentName": "[VERIFY: Student Name — Instagram Reel 1]",
+  "examOrBatch": "TNPSC Batch [VERIFY]",
+  "quote": "Placeholder slot for a verified Instagram Reel from @krishoba_academy. Add the direct Reel URL and student quote via /admin.",
+  "platform": "instagram",
+  "videoUrl": "https://www.instagram.com/krishoba_academy/",
+  "thumbnailUrl": "/images/placeholders/video-placeholder.svg",
+  "durationLabel": "Instagram Reel",
+  "featured": true,
+  "verified": false
+}

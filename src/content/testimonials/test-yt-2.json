@@ -1,0 +1,12 @@
+{
+  "id": "test-yt-2",
+  "studentName": "[VERIFY: Student Name — YouTube Testimonial 2]",
+  "examOrBatch": "TNPSC Success Story [VERIFY]",
+  "quote": "Placeholder slot for a second verified YouTube student success story video from @krishobaacademy7943. Update via /admin.",
+  "platform": "youtube",
+  "videoUrl": "https://www.youtube.com/@krishobaacademy7943",
+  "thumbnailUrl": "/images/placeholders/video-placeholder.svg",
+  "durationLabel": "YouTube • [VERIFY]",
+  "featured": true,
+  "verified": false
+}

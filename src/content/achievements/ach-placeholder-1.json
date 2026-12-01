@@ -1,0 +1,14 @@
+{
+  "id": "ach-placeholder-1",
+  "title": "[VERIFY: Rank / Selection Achievement Title]",
+  "examName": "TNPSC Group IV & VAO",
+  "year": "2025",
+  "studentOrMilestoneName": "[VERIFY: Student / Batch Name]",
+  "rankOrOutcome": "[VERIFY: Verified State Rank / Selection Post]",
+  "story": "Placeholder slot reserved for verified Krishoba Academy student selection story. Never publish unverified ranks; update with real student consent & photo in Admin.",
+  "category": "Rank Holder",
+  "imageUrl": "/images/placeholders/achievement-placeholder.svg",
+  "imageAlt": "Placeholder achievement card awaiting verified student photograph",
+  "featured": true,
+  "verified": false
+}

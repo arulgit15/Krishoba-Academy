@@ -1,0 +1,59 @@
+{
+  "academyName": "Krishoba Academy",
+  "academyNameTamil": "கிருஷோபா அகாடமி",
+  "tagline": "We Become What We Think About — Structured TNPSC & Tamil Nadu Competitive Exam Mentorship",
+  "domain": "https://krishobaacademy.example.com",
+  "whatsappNumber": "917975842871",
+  "whatsappDefaultMessage": "Hello Krishoba Academy, I would like details about upcoming TNPSC batches and test series.",
+  "phoneDisplay": "+91 79758 42871",
+  "email": "krishobaacademy@gmail.com",
+  "addressLine": "Online & E-Learning Mentorship [VERIFY: Physical Center Street Address if applicable]",
+  "districtState": "Chennai, Tamil Nadu, India",
+  "officeHours": "Mon–Sat, 9:00 AM – 6:30 PM [VERIFY: Exact Hours]",
+  "contactVerified": false,
+  "socials": {
+    "youtubeUrl": "https://www.youtube.com/@krishobaacademy7943",
+    "instagramUrl": "https://www.instagram.com/krishoba_academy/",
+    "telegramUrl": "https://t.me/krishobaofficial"
+  },
+  "differentiators": [
+    {
+      "title": "Fun Shortcuts & Memory Techniques",
+      "description": "Relatable mnemonics and memory shortcuts for Polity Articles, Geography, Economics years, and General Tamil.",
+      "icon": "book"
+    },
+    {
+      "title": "Fear-Free Test Preparation & Time Management",
+      "description": "Timed unit tests and structured mock practice designed to remove exam fear and improve speed and accuracy.",
+      "icon": "target"
+    },
+    {
+      "title": "Built for Rural, Working & Homemaker Aspirants",
+      "description": "Accessible e-learning mentorship reaching aspirants across Tamil Nadu who cannot attend daily physical centers.",
+      "icon": "users"
+    },
+    {
+      "title": "PYQ Marathons & Verified Circular Briefings",
+      "description": "Extensive Previous Year Question (PYQ) breakdowns paired with direct links to official TNPSC portals.",
+      "icon": "compass"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which competitive exams does Krishoba Academy focus on?",
+      "answer": "Krishoba Academy focuses on TNPSC Group I, Group II & IIA, Group IV & VAO, General Tamil, Quantitative Aptitude, and Tamil Nadu state competitive exams."
+    },
+    {
+      "question": "Can working aspirants and homemakers prepare through Krishoba Academy?",
+      "answer": "Yes. Krishoba Academy's e-learning model is specifically designed to support urban and rural aspirants, working professionals, and homemakers preparing from home."
+    },
+    {
+      "question": "How do I join test batches or ask about upcoming schedules?",
+      "answer": "Message +91 79758 42871 on WhatsApp, email krishobaacademy@gmail.com, or follow our official Telegram channel (t.me/krishobaofficial) for batch announcements."
+    },
+    {
+      "question": "Are the TNPSC job updates on this website official government notifications?",
+      "answer": "No. Krishoba Academy is a private coaching platform. We publish structured summaries for convenience and always link directly to official portals such as tnpsc.gov.in for final verification."
+    }
+  ]
+}

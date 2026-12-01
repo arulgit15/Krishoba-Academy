@@ -1,0 +1,6 @@
+# Cloudflare Pages Redirect Rules
+# Canonicalize common shortcuts and legacy paths
+/home / 301
+/tnpsc-jobs /jobs/ 301
+/tnpsc-jobs/* /jobs/:splat 301
+/whatsapp /contact/ 302

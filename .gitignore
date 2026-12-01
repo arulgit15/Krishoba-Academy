@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js & Static Export
+.next/
+out/
+build/
+next-env.d.ts
+
+# Cloudflare
+.wrangler/
+.dev.vars
+
+# Environment & Secrets
+.env
+.env*.local
+
+# Logs & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo

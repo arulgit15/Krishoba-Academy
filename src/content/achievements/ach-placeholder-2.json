@@ -1,0 +1,14 @@
+{
+  "id": "ach-placeholder-2",
+  "title": "[VERIFY: Group II / IIA Selection Milestone]",
+  "examName": "TNPSC Group II / IIA",
+  "year": "2025",
+  "studentOrMilestoneName": "[VERIFY: Student / Cohort Name]",
+  "rankOrOutcome": "[VERIFY: Verified Appointment Cadre]",
+  "story": "Placeholder slot for verified Group II / IIA Mains & Interview achievers. Replace via /admin with real candidate details and preparation takeaway.",
+  "category": "Selection Milestone",
+  "imageUrl": "/images/placeholders/achievement-placeholder.svg",
+  "imageAlt": "Placeholder milestone card awaiting verified felicitation photo",
+  "featured": true,
+  "verified": false
+}

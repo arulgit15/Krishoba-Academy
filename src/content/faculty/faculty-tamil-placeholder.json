@@ -1,0 +1,16 @@
+{
+  "slug": "faculty-tamil-placeholder",
+  "name": "[VERIFY: General Tamil Faculty Name]",
+  "role": "Senior Faculty — General Tamil",
+  "subject": "பொதுத் தமிழ் (Ilakkanam & Ilakkiyam)",
+  "qualification": "[VERIFY: M.A. Tamil / B.Ed / NET]",
+  "experience": "[VERIFY: Years of Teaching Experience]",
+  "bio": "Placeholder profile for Krishoba Academy's General Tamil specialist. Replace with verified faculty photo, qualifications, and teaching story.",
+  "specialty": "Samacheer Kalvi Tamil 100/100 Scoring Strategy",
+  "achievementsNote": "[VERIFY: Verified track record]",
+  "photoUrl": "/images/placeholders/faculty-placeholder.svg",
+  "photoAlt": "Placeholder portrait frame for Krishoba Academy General Tamil Faculty",
+  "order": 3,
+  "featured": false,
+  "verified": false
+}

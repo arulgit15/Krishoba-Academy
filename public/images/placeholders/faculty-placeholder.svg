@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none">
+  <rect width="400" height="440" fill="#F1E8D7"/>
+  <path d="M0 0H400V440H0V0Z" fill="url(#grid)" opacity="0.45"/>
+  <circle cx="200" cy="162" r="64" fill="#183153" fill-opacity="0.14"/>
+  <circle cx="200" cy="162" r="52" fill="#FFFDF8" stroke="#183153" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M104 374C104 316.562 146.981 270 200 270C253.019 270 296 316.562 296 374V440H104V374Z" fill="#183153" fill-opacity="0.14"/>
+  <path d="M116 378C116 326.085 153.608 284 200 284C246.392 284 284 326.085 284 378V440H116V378Z" fill="#FFFDF8" stroke="#183153" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="118" y="34" width="164" height="28" rx="14" fill="#EAF1FA" stroke="#CBD9EE"/>
+  <text x="200" y="52" text-anchor="middle" fill="#2457A7" font-family="sans-serif" font-size="12" font-weight="700">FACULTY PHOTO SLOT</text>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#183153" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+</svg>

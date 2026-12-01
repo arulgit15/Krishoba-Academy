@@ -1,0 +1,16 @@
+{
+  "slug": "faculty-aptitude-placeholder",
+  "name": "[VERIFY: Aptitude Faculty Name]",
+  "role": "Quantitative Aptitude & Reasoning Mentor",
+  "subject": "Aptitude, Mental Ability & TNUSRB Psychology",
+  "qualification": "[VERIFY: Qualification]",
+  "experience": "[VERIFY: Years of Teaching Experience]",
+  "bio": "Placeholder profile for Krishoba Academy's Quantitative Aptitude & Logical Reasoning mentor. Update via /admin before publishing live.",
+  "specialty": "Time-Saving Arithmetic & Shortcut Verification",
+  "achievementsNote": "[VERIFY: Verified batch notes]",
+  "photoUrl": "/images/placeholders/faculty-placeholder.svg",
+  "photoAlt": "Placeholder portrait frame for Krishoba Academy Aptitude Faculty",
+  "order": 4,
+  "featured": false,
+  "verified": false
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#EAF1FA"/>
+  <rect x="24" y="24" width="592" height="352" rx="16" fill="#FFFDF8" stroke="#CBD9EE" stroke-width="2"/>
+  <circle cx="320" cy="176" r="54" fill="#FDF3E1" stroke="#E7A33E" stroke-width="3"/>
+  <path d="M320 144L329.27 162.78L350 165.8L335 180.42L338.54 201.06L320 191.32L301.46 201.06L305 180.42L290 165.8L310.73 162.78L320 144Z" fill="#E7A33E"/>
+  <text x="320" y="276" text-anchor="middle" fill="#183153" font-family="sans-serif" font-size="18" font-weight="700">VERIFIED ACHIEVEMENT PHOTO SLOT</text>
+  <text x="320" y="304" text-anchor="middle" fill="#52647A" font-family="sans-serif" font-size="13">Upload real student felicitation / rank holder photo via Admin</text>
+</svg>

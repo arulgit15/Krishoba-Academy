@@ -1,0 +1,180 @@
+backend:
+  name: github
+  repo: arulgit15/Krishoba-Academy
+  branch: main
+  auth_endpoint: /api/auth
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "jobs"
+    label: "TNPSC & Govt Job Updates"
+    label_singular: "Job Notification"
+    folder: "src/content/jobs"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{applicationDeadline}})"
+    fields:
+      - { label: "URL Slug (lowercase, hyphens)", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens only"] }
+      - { label: "Notification Title", name: "title", widget: "string" }
+      - { label: "Organization", name: "organization", widget: "string" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "TNPSC Group Services"
+          - "TNPSC Technical & Departmental"
+          - "TNUSRB Police & SI"
+          - "TRB / TET Teaching"
+          - "Other TN Govt"
+      - { label: "Published Date (YYYY-MM-DD)", name: "publishedDate", widget: "string" }
+      - { label: "Application Deadline (YYYY-MM-DD)", name: "applicationDeadline", widget: "string" }
+      - { label: "Vacancies", name: "vacancies", widget: "string" }
+      - { label: "Academy Summary", name: "academySummary", widget: "text" }
+      - { label: "Eligibility Summary", name: "eligibilitySummary", widget: "text" }
+      - { label: "Educational Qualification", name: "educationalQualification", widget: "string" }
+      - { label: "Age Criteria", name: "ageCriteria", widget: "string" }
+      - label: "Important Dates"
+        name: "importantDates"
+        widget: "list"
+        fields:
+          - { label: "Label", name: "label", widget: "string" }
+          - { label: "Date Display", name: "date", widget: "string" }
+      - { label: "Application Fee", name: "applicationFee", widget: "string" }
+      - { label: "Selection Process Steps", name: "selectionProcess", widget: "list", field: { label: "Step", name: "step", widget: "string" } }
+      - { label: "How to Apply Steps", name: "howToApply", widget: "list", field: { label: "Step", name: "step", widget: "string" } }
+      - { label: "Official Notification URL", name: "officialNotificationUrl", widget: "string" }
+      - { label: "Official Apply URL", name: "officialApplyUrl", widget: "string" }
+      - { label: "Official Source Name", name: "sourceName", widget: "string" }
+      - { label: "Last Verified Date (YYYY-MM-DD)", name: "lastVerifiedDate", widget: "string" }
+      - { label: "Sample Placeholder?", name: "isSamplePlaceholder", widget: "boolean", default: false }
+
+  - name: "courses"
+    label: "Courses & Exam Tracks"
+    label_singular: "Course"
+    folder: "src/content/courses"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "URL Slug", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens only"] }
+      - { label: "Course Title", name: "title", widget: "string" }
+      - { label: "Tamil Subtitle", name: "tamilTitle", widget: "string", required: false }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options: ["TNPSC", "Uniformed Services", "Teaching & TET", "Foundation"]
+      - { label: "Short Summary", name: "shortSummary", widget: "text" }
+      - { label: "Target Audience", name: "targetAudience", widget: "text" }
+      - { label: "Subjects", name: "subjects", widget: "list", field: { label: "Subject", name: "subject", widget: "string" } }
+      - { label: "Preparation Approach", name: "preparationApproach", widget: "list", field: { label: "Point", name: "point", widget: "string" } }
+      - { label: "Exam Pattern Highlights", name: "examPatternHighlights", widget: "list", field: { label: "Highlight", name: "highlight", widget: "string" } }
+      - { label: "Batch Modes", name: "batchModes", widget: "list", field: { label: "Mode", name: "mode", widget: "string" } }
+      - { label: "Featured on Homepage", name: "featured", widget: "boolean", default: true }
+      - { label: "Placeholder?", name: "isPlaceholder", widget: "boolean", default: false }
+
+  - name: "faculty"
+    label: "Faculty & Mentors"
+    label_singular: "Faculty Member"
+    folder: "src/content/faculty"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "URL Slug", name: "slug", widget: "string", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens only"] }
+      - { label: "Full Name", name: "name", widget: "string" }
+      - { label: "Role", name: "role", widget: "string" }
+      - { label: "Subject", name: "subject", widget: "string" }
+      - { label: "Qualification", name: "qualification", widget: "string" }
+      - { label: "Experience", name: "experience", widget: "string" }
+      - { label: "Biography", name: "bio", widget: "text" }
+      - { label: "Teaching Specialty", name: "specialty", widget: "string" }
+      - { label: "Achievements Note", name: "achievementsNote", widget: "string", required: false }
+      - { label: "Photo", name: "photoUrl", widget: "image" }
+      - { label: "Photo Alt Text", name: "photoAlt", widget: "string" }
+      - { label: "Display Order (1 = First)", name: "order", widget: "number", value_type: "int", default: 99 }
+      - { label: "Featured on Homepage", name: "featured", widget: "boolean", default: true }
+      - { label: "Verified Profile?", name: "verified", widget: "boolean", default: false }
+
+  - name: "achievements"
+    label: "Achievements & Success Stories"
+    label_singular: "Achievement"
+    folder: "src/content/achievements"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{id}}"
+    fields:
+      - { label: "ID", name: "id", widget: "string" }
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Exam Name", name: "examName", widget: "string" }
+      - { label: "Year", name: "year", widget: "string" }
+      - { label: "Student / Milestone Name", name: "studentOrMilestoneName", widget: "string" }
+      - { label: "Rank / Outcome", name: "rankOrOutcome", widget: "string" }
+      - { label: "Story", name: "story", widget: "text" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options: ["Rank Holder", "Selection Milestone", "Academy Milestone"]
+      - { label: "Photo", name: "imageUrl", widget: "image", required: false }
+      - { label: "Photo Alt Text", name: "imageAlt", widget: "string", required: false }
+      - { label: "Featured on Homepage", name: "featured", widget: "boolean", default: true }
+      - { label: "Verified Record?", name: "verified", widget: "boolean", default: false }
+
+  - name: "testimonials"
+    label: "Video Testimonials"
+    label_singular: "Testimonial"
+    folder: "src/content/testimonials"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{id}}"
+    fields:
+      - { label: "ID", name: "id", widget: "string" }
+      - { label: "Student Name", name: "studentName", widget: "string" }
+      - { label: "Exam / Batch", name: "examOrBatch", widget: "string" }
+      - { label: "Quote", name: "quote", widget: "text" }
+      - { label: "Platform", name: "platform", widget: "select", options: ["youtube", "instagram"] }
+      - { label: "Video URL", name: "videoUrl", widget: "string" }
+      - { label: "YouTube Video ID (11 chars)", name: "youtubeId", widget: "string", required: false }
+      - { label: "Custom Thumbnail", name: "thumbnailUrl", widget: "image", required: false }
+      - { label: "Featured on Homepage", name: "featured", widget: "boolean", default: true }
+      - { label: "Verified?", name: "verified", widget: "boolean", default: false }
+
+  - name: "settings"
+    label: "Academy Settings"
+    files:
+      - label: "Site Identity, Contacts & FAQs"
+        name: "site"
+        file: "src/content/site.json"
+        fields:
+          - { label: "Academy Name", name: "academyName", widget: "string" }
+          - { label: "Academy Name (Tamil)", name: "academyNameTamil", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Canonical Domain URL", name: "domain", widget: "string" }
+          - { label: "WhatsApp Digits (e.g. 919876543210)", name: "whatsappNumber", widget: "string" }
+          - { label: "Default WhatsApp Message", name: "whatsappDefaultMessage", widget: "string" }
+          - { label: "Phone Display", name: "phoneDisplay", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Address Line", name: "addressLine", widget: "string" }
+          - { label: "District & State", name: "districtState", widget: "string" }
+          - { label: "Office Hours", name: "officeHours", widget: "string" }
+          - { label: "Contact Details Verified?", name: "contactVerified", widget: "boolean" }
+          - label: "Social Links"
+            name: "socials"
+            widget: "object"
+            fields:
+              - { label: "YouTube URL", name: "youtubeUrl", widget: "string" }
+              - { label: "Instagram URL", name: "instagramUrl", widget: "string" }
+              - { label: "Telegram URL", name: "telegramUrl", widget: "string", required: false }
+          - label: "Frequently Asked Questions"
+            name: "faqs"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
