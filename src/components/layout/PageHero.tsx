@@ -18,36 +18,40 @@ export function PageHero({
   description,
 }: PageHeroProps) {
   return (
-    <section className="surface-page-hero relative overflow-hidden border-b border-sand-border py-9 sm:py-12">
+    <section className="surface-page-hero relative overflow-hidden border-b border-sand-border py-5 sm:py-6">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-64 w-64 rounded-full bg-saffron/15 blur-3xl"
+        className="pointer-events-none absolute -top-20 right-0 h-48 w-48 rounded-full bg-saffron/15 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 left-1/4 h-56 w-56 rounded-full bg-primary/10 blur-3xl"
+        className="pointer-events-none absolute -bottom-20 left-1/4 h-44 w-44 rounded-full bg-primary/10 blur-3xl"
       />
 
       <Container width="wide" className="relative">
         <Breadcrumbs items={breadcrumbs} />
-        <div className="max-w-3xl border-l-4 border-saffron/85 pl-4 sm:pl-5">
-          <div className="space-y-3">
+        <div className="max-w-3xl border-l-4 border-saffron/85 pl-3.5 sm:pl-4">
+          <div className="space-y-1.5">
             {eyebrow ? (
               <Badge
                 variant="academic"
-                className="bg-paper/95 shadow-[0_1px_2px_rgba(24,49,83,0.06)]"
+                className="bg-paper/95 px-2.5 py-0.5 text-[11px] shadow-[0_1px_2px_rgba(24,49,83,0.06)]"
               >
                 <span className="h-1.5 w-1.5 rounded-full bg-saffron" aria-hidden="true" />
                 {eyebrow}
               </Badge>
             ) : null}
-            <h1 className="type-h1">{title}</h1>
+            <h1 className="font-display text-2xl font-bold leading-tight tracking-tight text-navy sm:text-[1.85rem]">
+              {title}
+            </h1>
             {tamilSubtitle ? (
-              <p className="tamil-text text-base font-semibold text-primary sm:text-lg">
+              <p className="tamil-text text-sm font-semibold text-primary sm:text-[15px]">
                 {tamilSubtitle}
               </p>
             ) : null}
-            <p className="type-body text-ink/85">{description}</p>
+            <p className="text-sm leading-relaxed text-ink/85 sm:text-[15px]">
+              {description}
+            </p>
           </div>
         </div>
       </Container>
